@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Icon?
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Office / PDF editor lock and temp files
+~$*
+*.tmp
+
+# Participant data: completed sheets and scores stay off GitHub
+data/
+scans/
+completed/
+*_scored.*
