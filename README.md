@@ -105,4 +105,4 @@ From worked example 2 in the guide (p. 16):
 
 ## Related
 
-- [**NavCity**](https://github.com/npresearchlab/navcity): the NavCity Toolkit, including the NavCity Maze VR task that comes before NARA.
+- [**NavCity**](https://github.com/npresearchlab/navcity): the Familiarization Trial and the NavCity Maze VR task that come before NARA.
