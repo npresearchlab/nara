@@ -1,7 +1,7 @@
 # NARA: NavCity Allocentric Representation Assessment
 
 NARA is a pen-and-paper task given right after a participant finishes the
-**NavCity Maze**, a virtual reality spatial navigation maze laid out like a city.
+[**NavCity Maze**](https://github.com/npresearchlab/navcity), a virtual reality spatial navigation maze laid out like a city.
 It measures how well people recall **allocentric (map-like) spatial
 representations** after navigating a new city-like environment.
 
@@ -105,4 +105,4 @@ From worked example 2 in the guide (p. 16):
 
 ## Related
 
-- **NavCity Maze**: the VR navigation task that comes before NARA (`../navcity`).
+- [**NavCity**](https://github.com/npresearchlab/navcity): the NavCity Toolkit, including the NavCity Maze VR task that comes before NARA.
